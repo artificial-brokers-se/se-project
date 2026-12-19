@@ -1,6 +1,4 @@
-# se-project
-
-Team Name: Artificial Brokers
+# Artificial Brokers
 
 - Sander Eric T. Seblario (sanderseblario9655@gmail.com) - Product Owner - Sprint 1
 
